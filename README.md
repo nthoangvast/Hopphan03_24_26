@@ -2,12 +2,12 @@ IATV2 Colorimeter Cloud
 
 Cloud platform for the IATV2 portable RGB colorimeter – Institute of Advanced Technology (IAT), Vietnam Academy of Science and Technology (VAST).
 
-![Uploading architecture.png…]()
+<img width="3400" height="3140" alt="architecture" src="https://github.com/user-attachments/assets/278ecbec-e3d8-4efc-a646-ee636409c12a" />
 
 
 Repository layout
-app-android/	Flutter source of the HP3.2-ICT Android app
-app-windows/	Offline Windows USB reader and XLSX exporter
+Hopphan03_24_26-Android-OS.apk/	Flutter source of the HP3.2-ICT Android app
+Hopphan03_24_26-Windows-OS.exe/	Offline Windows USB reader and XLSX exporter
 
 Model training and validation code: nthoangvast/dual-regime-calibration-model and nthoangvast/MLR-approach-predict-Ampicilin-
 
